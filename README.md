@@ -1,5 +1,5 @@
 <h1><strong>CS50P_SOLUTIONS</strong></h1>
-These are the solutoions of all the problems of python course CS50P by harvard.It contains real_life problem solutions.
+These are the solutions of all the problems of python course CS50P by harvard.It contains real_life problem solutions.
 <h2>Features:</h2>
 <ul><li>Problems Solved</li></ul>
 <ul><li>Comments Added for better understanding</li></ul>
